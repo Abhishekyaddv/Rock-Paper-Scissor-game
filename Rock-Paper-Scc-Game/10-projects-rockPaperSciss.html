@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scissors</title>
+    <link
+      rel="shortcut icon"
+      href="./../logo_chat_gpt_icon_267516.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="10-Rock-Paper-Scissor.css">
+  </head>
+  <body>
+    <p class="title">Rock Paper Scissors</p>
+    <button class="paper-img" onclick=" 
+      playGame('rock'); "
+    >
+      <img class="move-icon" src="rock-emoji.png">
+    </button>
+
+    <button class="paper-img"
+      onclick="
+      playGame('paper');"
+    >
+      <img class="move-icon" src="paper-emoji.png">
+    </button>
+
+    <button class="paper-img" onclick="
+      playGame('scissors'); "
+    >
+      <img class="move-icon" src="scissors-emoji.png">
+    </button>
+    <p class="Showing-result"></p>
+       <p class="Showing-two-result"> </p>
+       <p class="ShowingScore"></p>
+    <button class="reset-button" onclick=" onLoadScore(); ">
+      Reset score
+    </button>
+    <script src="10-Rock-Paper-Scissor.js"></script>
+  </body>
+  
+</html>
